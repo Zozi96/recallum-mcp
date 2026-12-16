@@ -17,7 +17,7 @@
 - [x] 3.2 Implementar un probe MCP local enlazado sólo a loopback, protegido por token efímero, que sirva `context` y `recall` deterministas, clasifique consultas sintéticas en memoria y registre únicamente fases, herramientas, claves retornadas y caracteres servidos.
 - [x] 3.3 Implementar el runner opt-in con selección de escenario, cliente, política, repeticiones y comando argv después de `--`; usar workspace temporal, variables de entorno acotadas, timeout, finalización garantizada del probe y limpieza en éxito o fallo.
 - [x] 3.4 Ejecutar los checks objetivos después del agente, convertir llamadas y resultados en ejecuciones compatibles con el evaluador y marcar como omitidas o incompletas las sesiones que no arrancan, no conectan o exceden el timeout sin fabricar eventos.
-- [x] 3.5 Añadir un agente falso de prueba y cubrir captura exitosa tras pivote, recall redundante, ausencia de checkpoint, fallo del verificador, timeout, limpieza, aislamiento del token y exclusión de `stdout`, `stderr` y texto de consultas del dataset.
+- [x] 3.5 Añadir un agente falso de prueba y cubrir captura exitosa tras pivote, recall redundante, ausencia de checkpoint, fallo de la validación automática, timeout, limpieza, aislamiento del token y exclusión de `stdout`, `stderr` y texto de consultas del dataset.
 
 ## 4. Documentación y verificación
 

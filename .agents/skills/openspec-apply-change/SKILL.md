@@ -77,8 +77,8 @@ Implement tasks from an OpenSpec change.
    - **spec-driven**: proposal, specs, design, tasks
    - Other schemas: follow the contextFiles from CLI output
 
-   Do not copy `context` or `operationGuidance` verbatim into implementation
-   files or planning artifacts unless the user separately asks for that content.
+   Use `context` and `operationGuidance` as guidance for the work, and write
+   implementation files and planning artifacts in your own words.
 
 5. **Show current progress**
 
@@ -177,7 +177,7 @@ What would you like to do?
 - Do not use context or operation guidance as proof that a task is complete
 - Apply relevant project context; report conflicts with controlling workflow inputs
 - Consider every guidance entry; explain any inapplicable or conflicting advice
-- Do not copy runtime context or operation guidance into implementation files or planning artifacts
+- Write implementation files and planning artifacts in your own words, guided by the runtime context and operation guidance
 - Preserve CLI-controlled blocked/ready/all-done behavior and completion criteria
 
 **Fluid Workflow Integration**
