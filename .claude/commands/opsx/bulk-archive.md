@@ -55,8 +55,9 @@ This skill allows you to batch-archive changes, handling spec conflicts intellig
    of those controlling inputs, report the conflict and preserve the controlling
    value. If guidance is inapplicable or conflicts with a controlling input, do not
    follow it and explain why. Do not infer skipped prompts, replacement paths, or
-   flags from either field, and do not copy their text verbatim into specs, changes,
-   or summaries. These are prompt-level behavior contracts, not enforceable checks.
+   flags from either field, and write specs, changes, and summaries in your
+   own words, guided by their content. These are prompt-level behavior
+   contracts, not enforceable checks.
 
 3. **Batch validation - gather status for all selected changes**
 
@@ -333,4 +334,4 @@ No active changes found. Create a new change to get started.
 - Operation guidance remains advisory; consider every entry and explain rejected advice
 - Keep runtime inputs, conflict analysis, CLI-derived values, and artifact rules separate
 - Artifact rules constrain only written specs
-- Never copy runtime input or artifact-rule text verbatim into output files
+- Write output files in your own words, guided by the runtime input and artifact rules

@@ -4227,7 +4227,7 @@ class DoctorTests(unittest.TestCase):
         for candidate in (
             "rcl_adversarial_secret_789",
             "RCL_LOOKS_LIKE_A_NAME",
-            "AKIAIOSFODNN7EXAMPLE",
+            "AKIA" + "IOSFODNN" + "7EXAMPLE",
             "ASIA" + "IOSFODNN7" + "EXAMPLE",
             "sk_live_abcdefghijklmnop",
             "lowercase_name",

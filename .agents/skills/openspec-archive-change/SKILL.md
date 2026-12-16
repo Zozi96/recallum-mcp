@@ -179,4 +179,4 @@ Archive a completed change in the experimental workflow.
 - Consider every guidance entry and explain any inapplicable or conflicting advice
 - Existing CLI checks, resolved paths, prompts, and command contracts are unchanged
 - Artifact rules constrain only the specs being written and are never operation guidance
-- Never copy runtime context, operation guidance, or artifact-rule text verbatim into output files
+- Write output files in your own words, guided by the runtime context, operation guidance, and artifact rules

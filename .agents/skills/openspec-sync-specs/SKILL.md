@@ -88,7 +88,7 @@ This is an **agent-driven** operation - you will read delta specs and directly e
    Apply returned `rules` only to the content and form of the main specs produced
    by this merge. Artifact rules are not operation guidance and cannot change
    selected roots, delta paths, CLI checks, or workflow steps. Use their text as
-   constraints without copying it verbatim into a main spec or summary.
+   constraints, expressing them in your own words in the main spec or summary.
 
    For each capability delta spec path selected in step 3 — the full `existingOutputPaths` list, or the narrowed subset when a caller supplied one (these may belong to a selected store, not the repo):
 
