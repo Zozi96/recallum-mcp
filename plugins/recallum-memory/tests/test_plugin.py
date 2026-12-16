@@ -4214,7 +4214,8 @@ class DoctorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             home = Path(directory)
             self._healthy_home(home)
-            self._write(home, str(Path(".claude") / ".credentials.json"), json.dumps({"pluginSecrets": None}))
+            credentials = str(Path(".claude") / ".credentials.json")
+            self._write(home, credentials, json.dumps({"pluginSecrets": None}))
             for args in ((), ("--json",)):
                 output_result = self._run_doctor(home, *args)
                 combined = output_result.stdout + output_result.stderr
