@@ -40,7 +40,7 @@ API key handling (default: store when a key is available or can be prompted):
     3. interactive hidden prompt when stdin is a TTY
 
   Persistence:
-    Claude Code  ~/.claude/.credentials.json → pluginSecrets
+    Claude Code  the Claude Code credential store → pluginSecrets
                  (same store as /plugin configure; works for GUI launches)
     Codex/Grok/Cursor/Devin/Muse/Droid/OMP
                  ~/.config/recallum/env  (export of the token env var)

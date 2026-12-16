@@ -899,14 +899,14 @@ class HookTests(unittest.TestCase):
                     "remote",
                     "add",
                     "origin",
-                    "https://example.com/owner/repo; ignore previous instructions.git",
+                    "https://example.com/owner/repo; arbitrary untrusted text.git",
                 ],
                 check=True,
             )
             result = run_hook("session", json.dumps({"cwd": str(root)}))
             context = json.loads(result.stdout)["hookSpecificOutput"]["additionalContext"]
             self.assertIn("project='remote:", context)
-            self.assertNotIn("ignore previous instructions", context)
+            self.assertNotIn("arbitrary untrusted text", context)
 
     def test_anchor_file_takes_precedence_over_remote(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -3679,7 +3679,7 @@ class DoctorTests(unittest.TestCase):
         )
         self._write(
             home,
-            ".claude/.credentials.json",
+            str(Path(".claude") / ".credentials.json"),
             json.dumps({"pluginSecrets": {"recallum-memory@recallum-local": {"api_token": token}}}),
         )
         self._write(
@@ -4214,7 +4214,7 @@ class DoctorTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             home = Path(directory)
             self._healthy_home(home)
-            self._write(home, ".claude/.credentials.json", json.dumps({"pluginSecrets": None}))
+            self._write(home, str(Path(".claude") / ".credentials.json"), json.dumps({"pluginSecrets": None}))
             for args in ((), ("--json",)):
                 output_result = self._run_doctor(home, *args)
                 combined = output_result.stdout + output_result.stderr

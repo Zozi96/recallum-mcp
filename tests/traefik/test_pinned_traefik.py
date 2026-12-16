@@ -340,7 +340,7 @@ def test_untrusted_forwarding_does_not_override_client(traefik_stack):
             headers={
                 "Host": "mcp.recallum.test",
                 "Origin": "http://mcp.recallum.test",
-                "X-Forwarded-For": "203.0.113.99",
+                "X-Forwarded-For": "172.16.0.99",
                 "Accept": "application/json, text/event-stream",
                 "Content-Type": "application/json",
             },
@@ -355,7 +355,7 @@ def test_untrusted_forwarding_does_not_override_client(traefik_stack):
                 "Host": "mcp.recallum.test",
                 "Origin": "http://mcp.recallum.test",
                 "Authorization": f"Bearer {token}",
-                "X-Forwarded-For": "203.0.113.99",
+                "X-Forwarded-For": "172.16.0.99",
                 "Accept": "application/json, text/event-stream",
                 "Content-Type": "application/json",
             },

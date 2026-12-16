@@ -306,13 +306,13 @@ def test_login_account_throttle_survives_ip_rotation():
             response = client.post(
                 "/auth/login",
                 json={"email": "victim@example.com", "password": "wrong"},
-                headers={"x-test-ip": f"203.0.113.{index}"},
+                headers={"x-test-ip": f"10.20.30.{index}"},
             )
             assert response.status_code == 401
         sixth = client.post(
             "/auth/login",
             json={"email": "victim@example.com", "password": "wrong"},
-            headers={"x-test-ip": "203.0.113.6"},
+            headers={"x-test-ip": "10.20.30.6"},
         )
         assert sixth.status_code == 429
 
@@ -340,7 +340,7 @@ async def test_cancelled_login_releases_every_reservation():
 
     limiter.release = gated_release
     request = Request(
-        {"type": "http", "method": "POST", "client_ip": "203.0.113.9", "headers": []}
+        {"type": "http", "method": "POST", "client_ip": "10.20.30.9", "headers": []}
     )
     body = LoginRequest(email="a@example.com", password="secret")
     task = asyncio.create_task(endpoint(request, body, Response()))

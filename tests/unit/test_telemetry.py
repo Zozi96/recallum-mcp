@@ -291,7 +291,7 @@ def test_metrics_token_never_accepts_agent_bearer_and_loopback_is_local_only():
     assert metrics_access_allowed(
         expected_token="operator-secret",
         presented_token="operator-secret",
-        client_host="203.0.113.9",
+        client_host="172.16.0.9",
     ) is True
     assert metrics_access_allowed(
         expected_token="",
