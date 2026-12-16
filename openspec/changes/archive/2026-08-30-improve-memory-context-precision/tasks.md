@@ -17,7 +17,7 @@
 
 - [x] 3.1 Ejecutar el baseline real-stack con admisión desactivada sobre un usuario/database desechables y registrar modelo, dataset, tunables, métricas globales y por etiqueta en `openspec/changes/improve-memory-context-precision/experiment-record.md`; verificar que dos ejecuciones desde el mismo estado producen informes idénticos.
 - [x] 3.2 Ejecutar una matriz acotada de candidatos para `recall_vector_min_similarity` sobre el mismo estado, modelo y dataset, y registrar `essential-recall@3`, `nDCG@5`, `irrelevant-rate@5` y densidad útil global y multilingüe en el mismo expediente.
-- [x] 3.3 Seleccionar el menor umbral que reduzca irrelevantes sin degradar ninguna guarda y verificar que el valor coincide con el expediente y una prueba fija el default; si ninguno cumple, conservarlo desactivado, documentar el bloqueo y volver al diseño sin completar ni archivar el cambio.
+- [x] 3.3 Seleccionar el menor umbral que reduzca irrelevantes sin degradar ninguna guarda dejando el valor coincidente con el registrado y fijado por una prueba como default; si ninguno cumple, conservarlo desactivado, documentar el bloqueo y volver al diseño sin completar ni archivar el cambio.
 
 ## 4. Validación integral y entrega
 

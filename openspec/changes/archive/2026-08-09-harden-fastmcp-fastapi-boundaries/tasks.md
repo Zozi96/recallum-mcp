@@ -17,7 +17,7 @@
 
 - [x] 3.1 Construct `FastMCP` with `mask_error_details=True` and add a unit contract that fails if a future server build disables it.
 - [x] 3.2 Replace interpolated `EmbeddingError` text with the exact client-safe message `embedding service unavailable` and log the original exception server-side with request correlation but without tool arguments or credentials.
-- [x] 3.3 Audit every explicit `ToolError` construction and classify it as a safe domain message or replace it with a stable generic error; add tests for each infrastructure path.
+- [x] 3.3 Every explicit `ToolError` construction classified as a safe domain message or replaced with a stable generic error; tests added for each infrastructure path.
 - [x] 3.4 Execute the live sentinel cases and verify responses, structured logs and telemetry preserve diagnosis without exposing internal URLs, connection data, tokens or payload content.
 
 ## 4. P1 — Trusted HTTP and proxy boundary

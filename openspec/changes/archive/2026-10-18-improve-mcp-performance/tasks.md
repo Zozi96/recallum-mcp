@@ -17,7 +17,7 @@
 
 ## 3. Menos consultas por llamada (D3, D6)
 
-- [x] 3.1 Cargar los pools de búsqueda y de `context_snapshot` sin anclas (`noload`) y adjuntar las anclas de los ítems servidos con una única consulta por llamada, conservando `selectin` en `get_memory`/`list_memories`/historial; verificar que `recall` y `context` siguen devolviendo las anclas correctas y que el conteo de 1.3 baja según lo previsto
+- [x] 3.1 Cargar los pools de búsqueda y de `context_snapshot` sin anclas (`noload`) y adjuntar las anclas de los ítems servidos con una única consulta por llamada, conservando `selectin` en `get_memory`/`list_memories`/historial; `recall` y `context` siguen devolviendo las anclas correctas y el conteo de 1.3 baja según lo previsto
 - [x] 3.2 Añadir el pre-chequeo de duplicado por hash antes de embeber en `remember` y la resolución de hashes en una consulta para `remember_batch` (embeber sólo faltantes), conservando la reverificación dentro de la transacción de escritura; verificar con un cliente de embeddings falso contador que un duplicado exacto no dispara ninguna llamada de embedding y que los tests de dedup/carrera existentes siguen verdes
 
 ## 4. Presupuesto de lectura para embeddings (D7)

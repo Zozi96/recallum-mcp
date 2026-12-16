@@ -17,4 +17,4 @@
 ## 4. Validación global
 
 - [x] 4.1 Ejecutar `uv run pytest tests/unit -q` completo y corregir regresiones. Verificación: suite unitaria verde.
-- [x] 4.2 Si hay PostgreSQL disponible, ejecutar la integración relevante. Verificación: `tests/integration` verde o marcado según su marker. Resultado: 124/125 verdes tras alinear `test_remember_batch_shares_one_transaction` al comportamiento diferido (la aserción pre-cambio esperaba el rebuild inline síncrono que esta change elimina deliberadamente).
+- [x] 4.2 Si hay PostgreSQL disponible, ejecutar la integración relevante (`tests/integration`, verde o marcado según su marker), alineando `test_remember_batch_shares_one_transaction` al comportamiento diferido: la aserción pre-cambio esperaba el rebuild inline síncrono que esta change elimina deliberadamente.

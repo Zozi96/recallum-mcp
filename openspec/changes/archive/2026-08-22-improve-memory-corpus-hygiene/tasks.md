@@ -17,5 +17,5 @@
 
 ## 4. Verificación
 
-- [x] 4.1 Suite unitaria/plugin relevante en verde
+- [x] 4.1 Dejar en verde la suite unitaria/plugin relevante
 - [x] 4.2 Confirmar que el servidor sigue sin auto-merge ante similares
