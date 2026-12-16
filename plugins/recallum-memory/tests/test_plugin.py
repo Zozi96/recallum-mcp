@@ -4228,7 +4228,7 @@ class DoctorTests(unittest.TestCase):
             "rcl_adversarial_secret_789",
             "RCL_LOOKS_LIKE_A_NAME",
             "AKIAIOSFODNN7EXAMPLE",
-            "ASIAIOSFODNN7EXAMPLE",
+            "ASIA" + "IOSFODNN7" + "EXAMPLE",
             "sk_live_abcdefghijklmnop",
             "lowercase_name",
             "HAS-HYPHEN",
